@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="GTsE1S0cS021cImVM3DFVQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="3832, -8, 1936, 1048" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJpSURBVDhPfZPrS5NhGMYli6CIgqh/oL70tQMdsYysD0UgfQn6YHTCPGYHjRISBMHSQrMMLSuIVKbTbVRG5MZ0zhMpHtOZ6zS3OXU63cHNvb94XmysN+qCC54H7uvHzX0/T0zMfwRsC4WXOqb8c5LT50Z4PuhzAw+A9cr6vwTkaqwmDjRkcrAxi7iGKyQ23aF7cjQEpCrr/xCwAqjJaCnjgr6IdscQrfZ+zjbfJcVYAtAArFLmIgLWBsOhllNNeRzVZaO1tokQeV0vSTWWimMtEKsMrQG2AwnAcaDz3bdOTry5zWHNdRaCfpI+FlLcqxKAAmV4U1iSnls9dne7YzjQ7hgKdDiHl3pcY2SbKzjzoYC5Ra/cjXq8RQDOKwFZBluvtE+djrAY3H51huydqsu8+Pye7/NOdten0jU54gPio8OxgCrNWEpmaxlWj4MelwWHb0a2yz9L/7RVHmCCNhunb+YHsDUasMEbCnSdfJtLtaWZgWkrR7Q3qPtixB2Yp3xAy666FC4Z7jM6K7I8BFZGA7bYFqZ+irZN9gHCkiS3vEOVzN76dOI112gcN2Gc6KN7ckQAbkXCy4C4Ty6Ld099GlaPXV6XUJtjkCeDOia8U/L9vL6Iwp4acbynBCRprG2SaNsT9EYA0fKG/BzT5VA7ZhDXZCUgv6RPjXg0tRY9OeYKeXW/nWOu5KKhWJ7D4MzXBeBQdFhs4HVm6yM2ViXKa8syPeamuTJiAcjtqEJv65XCklQNrIsGrJYkSZff/YqrpnLG5mzit4l3/hR4tuwqoEJ8IGBzJBwFOecLBdyL4dAwcFpAlTX/0i/gDlI/BgvVaAAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Kohan Services' /&gt;" Url="https://desk.zoho.com.au/agent/kohanservices/kohan-services/tickets/list/all-cases" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="810a8dbc362d37502dac81d4e536a1fe.jpg" xmlns="">0K8hOQU9bHEqUfwWcpgsx9A</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Kohan Services",
+  "Type": "App",
+  "Id": "AjryiX6i10uF9ToPA9YTow",
+  "Reference": "LTQWM6XwrUOYbm9X1oN02w/AjryiX6i10uF9ToPA9YTow",
+  "Created": "2025-09-09T01:06:31.7937979Z",
+  "Updated": "2025-09-09T01:06:31.7937979Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

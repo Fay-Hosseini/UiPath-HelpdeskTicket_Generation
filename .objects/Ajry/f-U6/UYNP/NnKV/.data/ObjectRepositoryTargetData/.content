@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mvhEEA3GeEiXnroeRT5nuQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="desk.zoho.com.au/agent/kohanservices/kohan-services/tickets/details/27031000000271019" DesignTimeRectangle="82, 162, 51, 17" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Tickets' parentid='react' tag='DIV' /&gt;" Guid="9c86c017-2f43-4c8e-a786-c38f4f939bbb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='#102 - Kohan Services' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="941999206f99a11b97067a43acf223f9.png" xmlns="">01t8H0ygvzEaroIC7rDh-Pw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ClickTrigger</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
